@@ -278,7 +278,7 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center p-4  hover:grayscale-0 transition-all duration-300 hover:scale-130">
               <Image
-                src="/Salesforce.svg"
+                src="/salesforce.svg"
                 alt="Salesforce"
                 width={140}
                 height={60}
