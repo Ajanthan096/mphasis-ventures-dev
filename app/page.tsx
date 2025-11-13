@@ -251,7 +251,7 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center p-4  hover:grayscale-0 transition-all duration-300 hover:scale-130">
               <Image
-                src="/google.png"
+                src="/Google.png"
                 alt="Google Cloud"
                 width={140}
                 height={60}
@@ -260,7 +260,7 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center p-4  hover:grayscale-0 transition-all duration-300 hover:scale-130">
               <Image
-                src="/microsoft.svg"
+                src="/Microsoft.svg"
                 alt="Microsoft"
                 width={140}
                 height={60}
@@ -269,7 +269,7 @@ export default function Home() {
             </div>
             <div className="flex items-center justify-center p-4  hover:grayscale-0 transition-all duration-300 hover:scale-130">
               <Image
-                src="/pega.svg"
+                src="/Pega.svg"
                 alt="Pega"
                 width={120}
                 height={60}
